@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [radhikasethi2011/SilencerEnhancerPredict](https://github.com/radhikasethi2011/SilencerEnhancerPredict). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 # CNN model for predicting enhancers and silencers
 ## How to use
 ### Traing a model 
